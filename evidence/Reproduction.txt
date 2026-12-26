@@ -1,0 +1,30 @@
+NAVAPUR ETA V9   /   REPRODUCTION CHECK
+
+The reference CSV, a fresh command-line fit and a separate execution of all 26 default notebook code cells produced identical files. The notebook ran locally in IPython. The browser upload and download steps in hosted Colab were not exercised.
+
+Each CSV contains 33,061 unique test IDs in official template order. Both column names match exactly. All predictions are numeric, finite and nonnegative. The output is 529,047 bytes. This check covers file integrity and reproducibility. It does not supply a competition score or confirm receipt by the portal.
+
+Reproduce with the supplied official ZIP and the default V9 setting. The README describes the commands for optional diagnostics. When comparing results on another platform, check library versions, input row order and floating-point differences.
+
+Reference output SHA-256
+4ecc1710d19d72ca3d9d880df3b29c239884f4f95cf098235ca41e5946d47bef  Navapur_V9.csv
+
+Original input files SHA-256
+587493116ea002ef5476351dd54420832e0b884ab55ca4145f29f7b2ac1cbdba  train.csv
+5df4446506e8c549a277c95f4456144a0a79e305a85aedb5e9b0a384cd6e3914  test.csv
+68768e29f2be1976392be3988deb6919ef041525907a33b1bd708aae14f72566  sample_submission.csv
+
+Reference environment
+Linux x86_64
+Python 3.12.16
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+threadpoolctl==3.6.0
+joblib==1.5.3
+ipython==9.19.1
+matplotlib==3.10.8
+
+Local evaluation
+Seven 80/20 splits use 61,905 fitting orders and 15,477 validation orders each. Both versions use the same rows for each split. The first six comparisons reuse previously fitted components. The additional split, seed 6872, ran from the original ZIP with the fixed model settings. See validation.csv for measurements and diagnostics.py to fit the comparisons again.

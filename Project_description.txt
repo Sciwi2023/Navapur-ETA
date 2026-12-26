@@ -1,0 +1,7 @@
+Navapur ETA | Estimating detours and local pickup delays
+
+On split 42, orders 1–2 km apart averaged 30.1 minutes on the same side of an inferred boundary and 47.6 across it. We tested three candidate crossings. In a separate tree model, adding a crossing flag and estimated route length reduced mean RMSE from 7.926 to 6.845 minutes.
+
+V9 combines five tree estimates and two neural averages with earlier pickup demand and errors on similar orders. It adjusts for pickup area, shift and rider profile consistency. Across seven overlapping 80/20 splits, mean RMSE fell from 4.6627 for V8 to 4.6552 minutes for V9. Two splits guided tuning. We fixed settings before the seventh check.
+
+We used only the supplied data, including unlabeled coordinates for clustering. AI assisted with code and analysis. Run the V9 notebook with dataset.zip or use python run.py --data dataset.zip --validate.
